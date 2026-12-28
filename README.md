@@ -1,14 +1,14 @@
 # Manuel González Gamito
 
-Full-stack developer at NTT Data. Computer Engineering, University of Málaga (2026).
+Computer Engineer (University of Málaga, 2026). Currently a software engineer at NTT Data.
 
 [Portfolio](https://manuelgonzalezgamito.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/manuglezg/) · manuelgonzga.2016@gmail.com
 
-I build web applications with Java Spring Boot, React, Vue.js and .NET, and my own mobile apps with React Native. I'm also interested in data, AI and automation.
+I have worked on web applications, mobile apps, data and AI projects, and systems automation, and I'm open to opportunities in any of these areas, as well as in cloud and cybersecurity.
 
 ## Experience
 
-**Full-Stack Software Engineer, NTT Data** (October 2025 to present)
+**Software Engineer (full-stack), NTT Data** (October 2025 to present)
 - Web applications and widgets for a large energy company with React, Vue.js and Java Spring Boot on Red Hat OpenShift.
 - REST API integration, authentication with MSAL and JWT, .NET endpoints and SQL query optimisation.
 - CI/CD with Jenkins and CloudBees, deployments on Azure.
@@ -29,11 +29,13 @@ Indra Prize, II Malackathon, University of Málaga (2025). An AI solution that c
 
 ## Skills
 
+- **Data and AI:** Python, Pandas, SQL, data cleaning and classification models
+- **Systems and security:** Linux and Windows administration, scripting, basic networking and cybersecurity
 - **Languages:** Java, C#, JavaScript, TypeScript, Python, SQL, C, C++
 - **Backend:** Spring Boot, .NET, Node.js, REST APIs, microservices
 - **Frontend and mobile:** React, Vue.js, Next.js, React Native, Expo
-- **Data:** SQL Server, PostgreSQL, MySQL, MongoDB, Supabase
-- **Cloud and DevOps:** Azure, OpenShift, Jenkins, Git
+- **Databases:** SQL Server, PostgreSQL, MySQL, MongoDB, Supabase
+- **Cloud and DevOps:** Azure, OpenShift, Jenkins, Git; basic AWS and Docker
 
 ## Education
 
